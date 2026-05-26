@@ -4,12 +4,14 @@ require 'app/funciones.php';
 
 $error = '';
 
+// Hash fijo de la contraseña '112233'
+define('PASS_HASH', '$2y$10$EjBZhvraYP50QsTLCRf7/0kayFCehhNb4YwU/gYicocqpSlCs9y2C');
+
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $usuario = trim($_POST['usuario'] ?? '');
     $clave   = trim($_POST['clave'] ?? '');
 
-    // Usuario fijo para practicar
-    if ($usuario === 'patron' && $clave === '112233') {
+    if ($usuario === 'patron' && password_verify($clave, PASS_HASH)) {
         $_SESSION['usuario_id'] = 1;
         $_SESSION['usuario_nombre'] = 'Administrador';
         redireccionar('panel.php');
@@ -26,7 +28,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 <?php endif; ?>
 
 <form method="post">
-    <label>Nombre de Usuario</label>
+    <label>Nombre del Usuario</label>
     <input type="text" name="usuario" placeholder="ingresar N.D.U">
 
     <label>Su Contraseña</label>
