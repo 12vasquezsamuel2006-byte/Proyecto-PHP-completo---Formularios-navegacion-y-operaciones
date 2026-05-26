@@ -1,0 +1,62 @@
+Proyecto PHP con formularios, navegación, operaciones matemáticas, sesiones y MySQL. Desarrollado como ejercicio práctico de aprendizaje.
+# Proyecto PHP — Formularios, Navegación y Operaciones
+
+Este proyecto lo desarrollé como parte de una guía práctica de PHP. 
+La idea era construir un sistema web real donde pudiera aplicar todo 
+lo aprendido sobre formularios, sesiones y base de datos.
+
+## ¿Qué aprendí haciendo esto?
+
+- Cómo capturar datos con $_POST y $_GET
+- Validar información antes de guardarla
+- Navegar entre páginas con PHP
+- Proteger páginas con sesiones
+- Conectar PHP con MySQL usando PDO
+- Subir archivos al servidor
+
+## Lo que incluye el proyecto
+
+El proyecto tiene dos partes: un mini sistema de inscripciones 
+y una serie de ejercicios prácticos.
+
+**Mini proyecto:**
+- Formulario de inscripción con cálculo de promedio
+- Calculadora de operaciones matemáticas
+- Login con sesión y panel protegido
+
+**Ejercicios:**
+1. Formulario de datos personales
+2. Calculadora con potencia incluida
+3. Formulario de matrícula con validaciones
+4. Calculadora de notas con promedio, mínima y máxima
+5. Búsqueda de registros por ID
+6. Login con sesiones y página protegida
+7. Formulario de contacto guardado en MySQL
+9. Subida de imágenes con validación de tipo y tamaño
+10. CRUD completo para gestionar inscripciones
+
+## Tecnologías
+
+- PHP 8.2
+- MySQL con PDO
+- HTML y CSS básico
+- XAMPP como servidor local
+
+## Cómo correrlo
+
+1. Tener XAMPP instalado
+2. Copiar la carpeta en `C:/xampp/htdocs/`
+3. Arrancar Apache y MySQL desde el panel de XAMPP
+4. Crear la base de datos `escuela_php` con las tablas `inscripciones` y `contactos`
+5. Abrir el navegador en `http://localhost/mi-proyecto-php/`
+
+## Acceso de prueba
+
+Para probar el login:
+- Usuario: patron
+- Contraseña: 112233
+
+## Autor
+
+Samuel Moreno Vasquez — Mayo 2026
+realize algunas cosas con humor y con mucha dedicacion y concentracion con la ayuda de Dios !
